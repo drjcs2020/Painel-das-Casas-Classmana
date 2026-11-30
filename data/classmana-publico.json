@@ -1,43 +1,43 @@
 {
   "schema": "classmana-painel-publico-v1",
-  "exportedAt": "2026-11-27T19:06:47.560Z",
+  "exportedAt": "2026-11-30T16:22:22.819Z",
   "note": "Dados de jogo para ranking recreativo; o Índice das Casas não é recalculado por este exportador.",
   "houses": [
     {
       "code": "A",
       "turma": "4º A",
       "students": 27,
-      "totalXp": 422056,
-      "xp": 15631.703703703704,
+      "totalXp": 423102,
+      "xp": 15670.444444444445,
       "level": 16.11111111111111,
-      "mana": 6.518518518518518,
+      "mana": 6.592592592592593,
       "hp": 9.814814814814815,
-      "goldTotal": 37032,
-      "gold": 1371.5555555555557
+      "goldTotal": 37214,
+      "gold": 1378.2962962962963
     },
     {
       "code": "B",
       "turma": "4º B",
       "students": 27,
-      "totalXp": 527796,
-      "xp": 19548,
-      "level": 20.074074074074073,
-      "mana": 8.037037037037036,
-      "hp": 8.11111111111111,
-      "goldTotal": 45281,
-      "gold": 1677.0740740740741
+      "totalXp": 529749,
+      "xp": 19620.333333333332,
+      "level": 20.14814814814815,
+      "mana": 8.148148148148149,
+      "hp": 8.222222222222221,
+      "goldTotal": 45674,
+      "gold": 1691.6296296296296
     },
     {
       "code": "C",
       "turma": "4º C",
       "students": 26,
-      "totalXp": 518515,
-      "xp": 19942.884615384617,
-      "level": 20.46153846153846,
+      "totalXp": 520295,
+      "xp": 20011.346153846152,
+      "level": 20.53846153846154,
       "mana": 9.961538461538462,
       "hp": 9.961538461538462,
-      "goldTotal": 64240,
-      "gold": 2470.769230769231
+      "goldTotal": 64620,
+      "gold": 2485.3846153846152
     }
   ],
   "teams": [
@@ -46,24 +46,24 @@
       "group": 2,
       "name": "Chama Congelante",
       "students": 5,
-      "totalXp": 116030,
-      "xp": 23206
+      "totalXp": 116678,
+      "xp": 23335.6
     },
     {
       "house": "C",
       "group": 1,
       "name": "Fadas Guerreiras",
       "students": 4,
-      "totalXp": 88716,
-      "xp": 22179
+      "totalXp": 89907,
+      "xp": 22476.75
     },
     {
       "house": "B",
       "group": 1,
       "name": "Fadas Guerreiras",
       "students": 4,
-      "totalXp": 86978,
-      "xp": 21744.5
+      "totalXp": 87822,
+      "xp": 21955.5
     },
     {
       "house": "C",
@@ -118,8 +118,8 @@
       "group": 3,
       "name": "Lobos e Gatunos",
       "students": 5,
-      "totalXp": 93884,
-      "xp": 18776.8
+      "totalXp": 94473,
+      "xp": 18894.6
     },
     {
       "house": "B",
@@ -142,8 +142,8 @@
       "group": 4,
       "name": "Cavaleiros e Guerreiros",
       "students": 4,
-      "totalXp": 67975,
-      "xp": 16993.75
+      "totalXp": 68436,
+      "xp": 17109
     },
     {
       "house": "A",
@@ -174,16 +174,16 @@
       "group": 1,
       "name": "Fadas Guerreiras",
       "students": 4,
-      "totalXp": 56818,
-      "xp": 14204.5
+      "totalXp": 57629,
+      "xp": 14407.25
     },
     {
       "house": "A",
       "group": 4,
       "name": "Cavaleiros e Guerreiros",
       "students": 5,
-      "totalXp": 70959,
-      "xp": 14191.8
+      "totalXp": 71194,
+      "xp": 14238.8
     }
   ],
   "students": [
@@ -201,11 +201,11 @@
       "house": "B",
       "name": "YAGO DOMINIQUE FLORINDO LOPES",
       "team": "Chama Congelante",
-      "level": 27,
-      "xp": 26915,
-      "mana": 9,
-      "hp": 9,
-      "gold": 5688
+      "level": 28,
+      "xp": 27563,
+      "mana": 10,
+      "hp": 10,
+      "gold": 5781
     },
     {
       "house": "C",
@@ -241,11 +241,21 @@
       "house": "C",
       "name": "SAMANTHA DIRCÉIA DOS SANTOS SILVA",
       "team": "Fadas Guerreiras",
-      "level": 24,
-      "xp": 23783,
+      "level": 25,
+      "xp": 24298,
       "mana": 10,
       "hp": 10,
-      "gold": 1035
+      "gold": 1119
+    },
+    {
+      "house": "C",
+      "name": "ANGELA TAYLINE RODRIGUES DA CRUZ",
+      "team": "Fadas Guerreiras",
+      "level": 24,
+      "xp": 23849,
+      "mana": 10,
+      "hp": 10,
+      "gold": 2872
     },
     {
       "house": "C",
@@ -259,23 +269,23 @@
     },
     {
       "house": "B",
+      "name": "ISABELLY DOS SANTOS MOREIRA",
+      "team": "Fadas Guerreiras",
+      "level": 24,
+      "xp": 23416,
+      "mana": 10,
+      "hp": 10,
+      "gold": 2632
+    },
+    {
+      "house": "B",
       "name": "MANUELE CHEM",
       "team": "Fadas Guerreiras",
       "level": 24,
-      "xp": 23342,
+      "xp": 23372,
       "mana": 9,
       "hp": 9,
-      "gold": 1495
-    },
-    {
-      "house": "C",
-      "name": "ANGELA TAYLINE RODRIGUES DA CRUZ",
-      "team": "Fadas Guerreiras",
-      "level": 24,
-      "xp": 23173,
-      "mana": 10,
-      "hp": 10,
-      "gold": 2754
+      "gold": 1530
     },
     {
       "house": "B",
@@ -309,16 +319,6 @@
     },
     {
       "house": "B",
-      "name": "ISABELLY DOS SANTOS MOREIRA",
-      "team": "Fadas Guerreiras",
-      "level": 23,
-      "xp": 22632,
-      "mana": 9,
-      "hp": 9,
-      "gold": 2480
-    },
-    {
-      "house": "B",
       "name": "MAYSA OLIVEIRA DE ANHAIA",
       "team": "Chama Congelante",
       "level": 23,
@@ -326,6 +326,16 @@
       "mana": 9,
       "hp": 8,
       "gold": 1179
+    },
+    {
+      "house": "A",
+      "name": "DEBORA YASMIN MARTINS LEAL",
+      "team": "Fadas Guerreiras",
+      "level": 22,
+      "xp": 21660,
+      "mana": 10,
+      "hp": 10,
+      "gold": 3658
     },
     {
       "house": "C",
@@ -342,10 +352,10 @@
       "name": "HELOISA VITORIA CORREA DA SILVA",
       "team": "Fadas Guerreiras",
       "level": 22,
-      "xp": 21592,
+      "xp": 21622,
       "mana": 9,
       "hp": 9,
-      "gold": 2582
+      "gold": 2602
     },
     {
       "house": "C",
@@ -356,6 +366,16 @@
       "mana": 10,
       "hp": 10,
       "gold": 1662
+    },
+    {
+      "house": "C",
+      "name": "ESTER SOUSA ALVES",
+      "team": "Lobos e Gatunos",
+      "level": 22,
+      "xp": 21457,
+      "mana": 10,
+      "hp": 10,
+      "gold": 3162
     },
     {
       "house": "B",
@@ -389,16 +409,6 @@
     },
     {
       "house": "A",
-      "name": "DEBORA YASMIN MARTINS LEAL",
-      "team": "Fadas Guerreiras",
-      "level": 22,
-      "xp": 21078,
-      "mana": 10,
-      "hp": 10,
-      "gold": 3578
-    },
-    {
-      "house": "A",
       "name": "LUIS AUGUSTO DE PAULA ALMEIDA",
       "team": "Lobos e Gatunos",
       "level": 22,
@@ -426,16 +436,6 @@
       "mana": 7,
       "hp": 10,
       "gold": 3231
-    },
-    {
-      "house": "C",
-      "name": "ESTER SOUSA ALVES",
-      "team": "Lobos e Gatunos",
-      "level": 21,
-      "xp": 20868,
-      "mana": 10,
-      "hp": 10,
-      "gold": 2984
     },
     {
       "house": "B",
@@ -728,6 +728,16 @@
       "gold": 459
     },
     {
+      "house": "B",
+      "name": "JOAO MIGUEL ANJOS DE DEUS",
+      "team": "Cavaleiros e Guerreiros",
+      "level": 18,
+      "xp": 17542,
+      "mana": 7,
+      "hp": 6,
+      "gold": 313
+    },
+    {
       "house": "A",
       "name": "VALDINEI IZAEL TYMKIW",
       "team": "Lobos e Gatunos",
@@ -756,16 +766,6 @@
       "mana": 10,
       "hp": 10,
       "gold": 1597
-    },
-    {
-      "house": "B",
-      "name": "JOAO MIGUEL ANJOS DE DEUS",
-      "team": "Cavaleiros e Guerreiros",
-      "level": 18,
-      "xp": 17081,
-      "mana": 6,
-      "hp": 5,
-      "gold": 220
     },
     {
       "house": "B",
@@ -812,10 +812,10 @@
       "name": "ANA JULIA PIMENTEL GOMES",
       "team": "Fadas Guerreiras",
       "level": 17,
-      "xp": 16185,
-      "mana": 8,
+      "xp": 16414,
+      "mana": 9,
       "hp": 10,
-      "gold": 1394
+      "gold": 1448
     },
     {
       "house": "B",
@@ -852,10 +852,10 @@
       "name": "ARTHUR OLIVEIRA RICARDO",
       "team": "Cavaleiros e Guerreiros",
       "level": 16,
-      "xp": 15011,
-      "mana": 9,
+      "xp": 15246,
+      "mana": 10,
       "hp": 10,
-      "gold": 190
+      "gold": 238
     },
     {
       "house": "B",
@@ -995,10 +995,10 @@
         "conv": 6.04,
         "tech": 9.44,
         "learn": 10,
-        "comp": 8.74,
+        "comp": 8.87,
         "mission": 10
       },
-      "score": 8.15
+      "score": 8.16
     },
     {
       "code": "B",
@@ -1006,10 +1006,10 @@
         "conv": 5.76,
         "tech": 7.58,
         "learn": 10,
-        "comp": 9.12,
+        "comp": 9.24,
         "mission": 10
       },
-      "score": 7.61
+      "score": 7.62
     },
     {
       "code": "C",
@@ -1023,6 +1023,6 @@
       "score": 7.56
     }
   ],
-  "indexComputedAt": "2026-11-27T19:06:27.960Z",
+  "indexComputedAt": "2026-11-30T16:21:53.165Z",
   "indexMethod": "v1.3: referência histórica + recompensas genéricas válidas em Aprendizagem; revisão histórica pendente"
 }
