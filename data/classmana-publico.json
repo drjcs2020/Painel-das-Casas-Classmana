@@ -1,19 +1,19 @@
 {
   "schema": "classmana-painel-publico-v1",
-  "exportedAt": "2026-11-30T19:39:28.710Z",
+  "exportedAt": "2026-12-01T16:43:19.679Z",
   "note": "Dados de jogo para ranking recreativo; o Índice das Casas não é recalculado por este exportador.",
   "houses": [
     {
       "code": "A",
       "turma": "4º A",
       "students": 27,
-      "totalXp": 425102,
-      "xp": 15744.518518518518,
+      "totalXp": 423702,
+      "xp": 15692.666666666666,
       "level": 16.185185185185187,
-      "mana": 6.888888888888889,
-      "hp": 9.148148148148149,
-      "goldTotal": 36554,
-      "gold": 1353.851851851852
+      "mana": 6.444444444444445,
+      "hp": 8.703703703703704,
+      "goldTotal": 35616,
+      "gold": 1319.111111111111
     },
     {
       "code": "B",
@@ -31,13 +31,13 @@
       "code": "C",
       "turma": "4º C",
       "students": 26,
-      "totalXp": 522925,
-      "xp": 20112.5,
+      "totalXp": 523035,
+      "xp": 20116.73076923077,
       "level": 20.576923076923077,
       "mana": 9.961538461538462,
       "hp": 10,
-      "goldTotal": 64830,
-      "gold": 2493.4615384615386
+      "goldTotal": 64860,
+      "gold": 2494.6153846153848
     }
   ],
   "teams": [
@@ -54,8 +54,8 @@
       "group": 1,
       "name": "Fadas Guerreiras",
       "students": 4,
-      "totalXp": 90337,
-      "xp": 22584.25
+      "totalXp": 90447,
+      "xp": 22611.75
     },
     {
       "house": "B",
@@ -150,8 +150,8 @@
       "group": 2,
       "name": "Chama Congelante",
       "students": 4,
-      "totalXp": 66046,
-      "xp": 16511.5
+      "totalXp": 65546,
+      "xp": 16386.5
     },
     {
       "house": "A",
@@ -163,27 +163,27 @@
     },
     {
       "house": "A",
-      "group": 5,
-      "name": "Magicos e Engenheiros",
-      "students": 5,
-      "totalXp": 72590,
-      "xp": 14518
-    },
-    {
-      "house": "A",
       "group": 1,
       "name": "Fadas Guerreiras",
       "students": 4,
-      "totalXp": 58029,
-      "xp": 14507.25
+      "totalXp": 58129,
+      "xp": 14532.25
+    },
+    {
+      "house": "A",
+      "group": 5,
+      "name": "Magicos e Engenheiros",
+      "students": 5,
+      "totalXp": 72340,
+      "xp": 14468
     },
     {
       "house": "A",
       "group": 4,
       "name": "Cavaleiros e Guerreiros",
       "students": 5,
-      "totalXp": 71374,
-      "xp": 14274.8
+      "totalXp": 70624,
+      "xp": 14124.8
     }
   ],
   "students": [
@@ -469,6 +469,16 @@
     },
     {
       "house": "C",
+      "name": "SOPHIA DA ROSA",
+      "team": "Fadas Guerreiras",
+      "level": 21,
+      "xp": 20499,
+      "mana": 10,
+      "hp": 10,
+      "gold": 987
+    },
+    {
+      "house": "C",
       "name": "ANA MARIA",
       "team": "Lobos e Gatunos",
       "level": 21,
@@ -476,16 +486,6 @@
       "mana": 10,
       "hp": 10,
       "gold": 3695
-    },
-    {
-      "house": "C",
-      "name": "SOPHIA DA ROSA",
-      "team": "Fadas Guerreiras",
-      "level": 21,
-      "xp": 20389,
-      "mana": 10,
-      "hp": 10,
-      "gold": 957
     },
     {
       "house": "C",
@@ -548,16 +548,6 @@
       "gold": 1857
     },
     {
-      "house": "A",
-      "name": "DAVI OLIVEIRA CARNEIRO",
-      "team": "Chama Congelante",
-      "level": 20,
-      "xp": 19866,
-      "mana": 3,
-      "hp": 8,
-      "gold": 2254
-    },
-    {
       "house": "C",
       "name": "EMILY DOS SANTOS BUENO",
       "team": "Chama Congelante",
@@ -566,6 +556,16 @@
       "mana": 10,
       "hp": 10,
       "gold": 3027
+    },
+    {
+      "house": "A",
+      "name": "DAVI OLIVEIRA CARNEIRO",
+      "team": "Chama Congelante",
+      "level": 20,
+      "xp": 19616,
+      "mana": 1,
+      "hp": 6,
+      "gold": 2054
     },
     {
       "house": "B",
@@ -598,16 +598,6 @@
       "gold": 3544
     },
     {
-      "house": "A",
-      "name": "KENIDY RYAN OLIVEIRA DOS SANTOS",
-      "team": "Chama Congelante",
-      "level": 20,
-      "xp": 19353,
-      "mana": 10,
-      "hp": 10,
-      "gold": 2593
-    },
-    {
       "house": "B",
       "name": "MARIA VITORIA",
       "team": "Magicos e Engenheiros",
@@ -636,6 +626,16 @@
       "mana": 9,
       "hp": 9,
       "gold": 2235
+    },
+    {
+      "house": "A",
+      "name": "KENIDY RYAN OLIVEIRA DOS SANTOS",
+      "team": "Chama Congelante",
+      "level": 20,
+      "xp": 19103,
+      "mana": 8,
+      "hp": 8,
+      "gold": 2393
     },
     {
       "house": "A",
@@ -779,16 +779,6 @@
     },
     {
       "house": "A",
-      "name": "JAN IKARO SILVA",
-      "team": "Cavaleiros e Guerreiros",
-      "level": 17,
-      "xp": 16884,
-      "mana": 7,
-      "hp": 8,
-      "gold": 1524
-    },
-    {
-      "house": "A",
       "name": "MAYARA MARTINS",
       "team": "Magicos e Engenheiros",
       "level": 17,
@@ -799,23 +789,33 @@
     },
     {
       "house": "A",
-      "name": "KAUA HENRIQUE CASTANHO SILVA",
+      "name": "JAN IKARO SILVA",
       "team": "Cavaleiros e Guerreiros",
       "level": 17,
-      "xp": 16796,
-      "mana": 2,
-      "hp": 8,
-      "gold": 10
+      "xp": 16634,
+      "mana": 5,
+      "hp": 6,
+      "gold": 1324
     },
     {
       "house": "A",
       "name": "ANA JULIA PIMENTEL GOMES",
       "team": "Fadas Guerreiras",
       "level": 17,
-      "xp": 16514,
+      "xp": 16614,
       "mana": 10,
       "hp": 10,
-      "gold": 1458
+      "gold": 1478
+    },
+    {
+      "house": "A",
+      "name": "KAUA HENRIQUE CASTANHO SILVA",
+      "team": "Cavaleiros e Guerreiros",
+      "level": 17,
+      "xp": 16546,
+      "mana": 0,
+      "hp": 6,
+      "gold": 0
     },
     {
       "house": "B",
@@ -852,10 +852,10 @@
       "name": "ARTHUR OLIVEIRA RICARDO",
       "team": "Cavaleiros e Guerreiros",
       "level": 16,
-      "xp": 15266,
-      "mana": 8,
-      "hp": 8,
-      "gold": 148
+      "xp": 15016,
+      "mana": 6,
+      "hp": 6,
+      "gold": 0
     },
     {
       "house": "B",
@@ -902,10 +902,10 @@
       "name": "EMANUEL MACHADO",
       "team": "Magicos e Engenheiros",
       "level": 13,
-      "xp": 12876,
-      "mana": 5,
-      "hp": 7,
-      "gold": 1376
+      "xp": 12626,
+      "mana": 3,
+      "hp": 5,
+      "gold": 1176
     },
     {
       "house": "B",
@@ -1023,6 +1023,6 @@
       "score": 7.56
     }
   ],
-  "indexComputedAt": "2026-11-30T19:38:53.464Z",
+  "indexComputedAt": "2026-12-01T16:42:47.073Z",
   "indexMethod": "v1.3: referência histórica + recompensas genéricas válidas em Aprendizagem; revisão histórica pendente"
 }
