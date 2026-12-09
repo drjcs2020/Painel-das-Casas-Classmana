@@ -1,6 +1,6 @@
 {
   "schema": "classmana-painel-publico-v1",
-  "exportedAt": "2026-12-09T19:45:10.781Z",
+  "exportedAt": "2026-12-09T20:03:08.207Z",
   "note": "Dados de jogo para ranking recreativo; o Índice das Casas não é recalculado por este exportador.",
   "houses": [
     {
@@ -1023,6 +1023,6 @@
       "score": 7.5
     }
   ],
-  "indexComputedAt": "2026-12-09T19:44:30.589Z",
+  "indexComputedAt": "2026-12-09T20:02:33.134Z",
   "indexMethod": "v1.3: referência histórica + recompensas genéricas válidas em Aprendizagem; revisão histórica pendente"
 }
