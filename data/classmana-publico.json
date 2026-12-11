@@ -1,43 +1,43 @@
 {
   "schema": "classmana-painel-publico-v1",
-  "exportedAt": "2026-12-10T19:38:26.585Z",
+  "exportedAt": "2026-12-11T17:29:26.155Z",
   "note": "Dados de jogo para ranking recreativo; o Índice das Casas não é recalculado por este exportador.",
   "houses": [
     {
       "code": "A",
       "turma": "4º A",
       "students": 27,
-      "totalXp": 454836,
-      "xp": 16845.777777777777,
-      "level": 17.40740740740741,
-      "mana": 9.703703703703704,
-      "hp": 9.851851851851851,
-      "goldTotal": 38523,
-      "gold": 1426.7777777777778
+      "totalXp": 457266,
+      "xp": 16935.777777777777,
+      "level": 17.444444444444443,
+      "mana": 9.407407407407407,
+      "hp": 9.518518518518519,
+      "goldTotal": 38723,
+      "gold": 1434.1851851851852
     },
     {
       "code": "B",
       "turma": "4º B",
       "students": 27,
-      "totalXp": 497692,
-      "xp": 18433.037037037036,
-      "level": 18.925925925925927,
-      "mana": 4.222222222222222,
-      "hp": 6.444444444444445,
-      "goldTotal": 36637,
-      "gold": 1356.9259259259259
+      "totalXp": 500392,
+      "xp": 18533.037037037036,
+      "level": 19.14814814814815,
+      "mana": 5.222222222222222,
+      "hp": 7.333333333333333,
+      "goldTotal": 36077,
+      "gold": 1336.1851851851852
     },
     {
       "code": "C",
       "turma": "4º C",
       "students": 26,
-      "totalXp": 432757,
-      "xp": 16644.5,
-      "level": 17.26923076923077,
-      "mana": 0.23076923076923078,
-      "hp": 2.6153846153846154,
-      "goldTotal": 37557,
-      "gold": 1444.5
+      "totalXp": 433947,
+      "xp": 16690.26923076923,
+      "level": 17.346153846153847,
+      "mana": 1.0384615384615385,
+      "hp": 2.9615384615384617,
+      "goldTotal": 37312,
+      "gold": 1435.076923076923
     }
   ],
   "teams": [
@@ -46,144 +46,144 @@
       "group": 2,
       "name": "Chama Congelante",
       "students": 5,
-      "totalXp": 117993,
-      "xp": 23598.6
+      "totalXp": 118503,
+      "xp": 23700.6
     },
     {
       "house": "B",
       "group": 1,
       "name": "Fadas Guerreiras",
       "students": 4,
-      "totalXp": 88354,
-      "xp": 22088.5
+      "totalXp": 88804,
+      "xp": 22201
     },
     {
       "house": "A",
       "group": 6,
       "name": "Dragoes de Combate",
       "students": 4,
-      "totalXp": 83160,
-      "xp": 20790
+      "totalXp": 83680,
+      "xp": 20920
     },
     {
       "house": "B",
       "group": 5,
       "name": "Magicos e Engenheiros",
       "students": 5,
-      "totalXp": 95522,
-      "xp": 19104.4
+      "totalXp": 95832,
+      "xp": 19166.4
     },
     {
       "house": "C",
       "group": 2,
       "name": "Chama Congelante",
       "students": 4,
-      "totalXp": 75859,
-      "xp": 18964.75
+      "totalXp": 75939,
+      "xp": 18984.75
     },
     {
       "house": "C",
       "group": 5,
       "name": "Magicos e Engenheiros",
       "students": 5,
-      "totalXp": 93943,
-      "xp": 18788.6
+      "totalXp": 94513,
+      "xp": 18902.6
     },
     {
       "house": "B",
       "group": 6,
       "name": "Dragoes de Combate",
       "students": 4,
-      "totalXp": 73659,
-      "xp": 18414.75
+      "totalXp": 74119,
+      "xp": 18529.75
     },
     {
       "house": "C",
       "group": 3,
       "name": "Lobos e Gatunos",
       "students": 5,
-      "totalXp": 91338,
-      "xp": 18267.6
+      "totalXp": 91398,
+      "xp": 18279.6
     },
     {
       "house": "A",
       "group": 2,
       "name": "Chama Congelante",
       "students": 4,
-      "totalXp": 70459,
-      "xp": 17614.75
+      "totalXp": 70889,
+      "xp": 17722.25
     },
     {
       "house": "A",
       "group": 3,
       "name": "Lobos e Gatunos",
       "students": 5,
-      "totalXp": 84906,
-      "xp": 16981.2
+      "totalXp": 85206,
+      "xp": 17041.2
     },
     {
       "house": "C",
       "group": 1,
       "name": "Fadas Guerreiras",
       "students": 4,
-      "totalXp": 66031,
-      "xp": 16507.75
+      "totalXp": 66041,
+      "xp": 16510.25
     },
     {
       "house": "C",
       "group": 4,
       "name": "Cavaleiros e Guerreiros",
       "students": 4,
-      "totalXp": 65213,
-      "xp": 16303.25
+      "totalXp": 65563,
+      "xp": 16390.75
     },
     {
       "house": "A",
       "group": 1,
       "name": "Fadas Guerreiras",
       "students": 4,
-      "totalXp": 62742,
-      "xp": 15685.5
+      "totalXp": 63182,
+      "xp": 15795.5
     },
     {
       "house": "A",
       "group": 5,
       "name": "Magicos e Engenheiros",
       "students": 5,
-      "totalXp": 77250,
-      "xp": 15450
+      "totalXp": 77620,
+      "xp": 15524
     },
     {
       "house": "A",
       "group": 4,
       "name": "Cavaleiros e Guerreiros",
       "students": 5,
-      "totalXp": 76319,
-      "xp": 15263.8
+      "totalXp": 76689,
+      "xp": 15337.8
     },
     {
       "house": "B",
       "group": 3,
       "name": "Lobos e Gatunos",
       "students": 5,
-      "totalXp": 70921,
-      "xp": 14184.2
+      "totalXp": 71471,
+      "xp": 14294.2
     },
     {
       "house": "B",
       "group": 4,
       "name": "Cavaleiros e Guerreiros",
       "students": 4,
-      "totalXp": 51243,
-      "xp": 12810.75
+      "totalXp": 51663,
+      "xp": 12915.75
     },
     {
       "house": "C",
       "group": 6,
       "name": "Dragoes de Combate",
       "students": 4,
-      "totalXp": 40373,
-      "xp": 10093.25
+      "totalXp": 40493,
+      "xp": 10123.25
     }
   ],
   "students": [
@@ -191,261 +191,251 @@
       "house": "B",
       "name": "YAGO DOMINIQUE FLORINDO LOPES",
       "team": "Chama Congelante",
-      "level": 28,
-      "xp": 27986,
+      "level": 29,
+      "xp": 28086,
       "mana": 10,
       "hp": 10,
-      "gold": 5747
+      "gold": 5757
     },
     {
       "house": "C",
       "name": "ADENIR MIGUEL FERREIRA DA SILVA",
       "team": "Chama Congelante",
-      "level": 28,
-      "xp": 27909,
-      "mana": 0,
-      "hp": 4,
-      "gold": 5557
-    },
-    {
-      "house": "C",
-      "name": "BRAIAN DA SILVA DE OLIVEIRA",
-      "team": "Magicos e Engenheiros",
-      "level": 26,
-      "xp": 25486,
-      "mana": 0,
-      "hp": 6,
-      "gold": 4786
+      "level": 29,
+      "xp": 28059,
+      "mana": 2,
+      "hp": 5,
+      "gold": 5637
     },
     {
       "house": "C",
       "name": "ANDREW GUSTAVO FELIX DE FREITAS",
       "team": "Cavaleiros e Guerreiros",
       "level": 26,
-      "xp": 25481,
-      "mana": 2,
-      "hp": 5,
-      "gold": 4516
+      "xp": 25611,
+      "mana": 3,
+      "hp": 6,
+      "gold": 4556
+    },
+    {
+      "house": "C",
+      "name": "BRAIAN DA SILVA DE OLIVEIRA",
+      "team": "Magicos e Engenheiros",
+      "level": 26,
+      "xp": 25586,
+      "mana": 1,
+      "hp": 7,
+      "gold": 4796
     },
     {
       "house": "B",
       "name": "MIGUEL DE MÉLO",
       "team": "Chama Congelante",
       "level": 26,
-      "xp": 25208,
-      "mana": 4,
-      "hp": 7,
-      "gold": 4928
+      "xp": 25308,
+      "mana": 5,
+      "hp": 8,
+      "gold": 4938
     },
     {
       "house": "B",
       "name": "MANUELE CHEM",
       "team": "Fadas Guerreiras",
       "level": 24,
-      "xp": 23685,
-      "mana": 4,
-      "hp": 7,
-      "gold": 121
+      "xp": 23795,
+      "mana": 5,
+      "hp": 8,
+      "gold": 141
     },
     {
       "house": "B",
       "name": "ISABELLY DOS SANTOS MOREIRA",
       "team": "Fadas Guerreiras",
       "level": 24,
-      "xp": 23499,
-      "mana": 4,
-      "hp": 7,
-      "gold": 1455
+      "xp": 23609,
+      "mana": 5,
+      "hp": 8,
+      "gold": 1475
+    },
+    {
+      "house": "C",
+      "name": "RALINNE ELIZA",
+      "team": "Magicos e Engenheiros",
+      "level": 24,
+      "xp": 23186,
+      "mana": 5,
+      "hp": 5,
+      "gold": 85
     },
     {
       "house": "B",
       "name": "MIGUEL HENRIQUE SAMPAIO BEGES",
       "team": "Magicos e Engenheiros",
       "level": 24,
-      "xp": 23258,
-      "mana": 4,
-      "hp": 6,
+      "xp": 23158,
+      "mana": 0,
+      "hp": 4,
       "gold": 0
+    },
+    {
+      "house": "B",
+      "name": "BERNARDO MACHADO HENNIPMANN",
+      "team": "Lobos e Gatunos",
+      "level": 24,
+      "xp": 23078,
+      "mana": 7,
+      "hp": 8,
+      "gold": 4008
     },
     {
       "house": "C",
       "name": "SAMANTHA DIRCÉIA DOS SANTOS SILVA",
       "team": "Fadas Guerreiras",
       "level": 24,
-      "xp": 23228,
+      "xp": 23028,
       "mana": 0,
-      "hp": 1,
-      "gold": 174
-    },
-    {
-      "house": "B",
-      "name": "BERNARDO MACHADO HENNIPMANN",
-      "team": "Lobos e Gatunos",
-      "level": 23,
-      "xp": 22958,
-      "mana": 5,
-      "hp": 7,
-      "gold": 3978
+      "hp": 0,
+      "gold": 94
     },
     {
       "house": "A",
       "name": "DEBORA YASMIN MARTINS LEAL",
       "team": "Fadas Guerreiras",
       "level": 23,
-      "xp": 22842,
+      "xp": 22972,
       "mana": 10,
       "hp": 10,
-      "gold": 4004
+      "gold": 4044
     },
     {
       "house": "C",
       "name": "NICOLAS ANTONIO DIAS GONÇALVES",
       "team": "Dragoes de Combate",
       "level": 23,
-      "xp": 22745,
-      "mana": 3,
-      "hp": 6,
-      "gold": 4783
-    },
-    {
-      "house": "C",
-      "name": "RALINNE ELIZA",
-      "team": "Magicos e Engenheiros",
-      "level": 23,
-      "xp": 22736,
-      "mana": 0,
-      "hp": 4,
-      "gold": 0
+      "xp": 22865,
+      "mana": 5,
+      "hp": 7,
+      "gold": 4803
     },
     {
       "house": "C",
       "name": "ANGELA TAYLINE RODRIGUES DA CRUZ",
       "team": "Fadas Guerreiras",
       "level": 23,
-      "xp": 22614,
-      "mana": 0,
-      "hp": 2,
-      "gold": 152
+      "xp": 22724,
+      "mana": 1,
+      "hp": 3,
+      "gold": 172
     },
     {
       "house": "A",
       "name": "LUIS AUGUSTO DE PAULA ALMEIDA",
       "team": "Lobos e Gatunos",
       "level": 23,
-      "xp": 22560,
+      "xp": 22660,
       "mana": 10,
       "hp": 10,
-      "gold": 4621
+      "gold": 4631
     },
     {
       "house": "A",
       "name": "EMANUEL MARCONDES GALVÃO",
       "team": "Magicos e Engenheiros",
       "level": 23,
-      "xp": 22240,
+      "xp": 22370,
       "mana": 10,
       "hp": 10,
-      "gold": 3587
+      "gold": 3627
     },
     {
       "house": "A",
       "name": "ISABELA PRADO",
       "team": "Dragoes de Combate",
       "level": 23,
-      "xp": 22190,
+      "xp": 22310,
       "mana": 10,
       "hp": 10,
-      "gold": 1103
+      "gold": 1133
     },
     {
       "house": "B",
       "name": "MAYSA OLIVEIRA DE ANHAIA",
       "team": "Chama Congelante",
       "level": 23,
-      "xp": 22178,
-      "mana": 5,
-      "hp": 7,
-      "gold": 1025
+      "xp": 22288,
+      "mana": 6,
+      "hp": 8,
+      "gold": 1045
     },
     {
       "house": "B",
       "name": "HELOISA VITORIA CORREA DA SILVA",
       "team": "Fadas Guerreiras",
       "level": 22,
-      "xp": 21705,
-      "mana": 4,
-      "hp": 6,
-      "gold": 2388
+      "xp": 21825,
+      "mana": 5,
+      "hp": 7,
+      "gold": 2418
     },
     {
       "house": "B",
       "name": "ANA NATHALIA DA CRUZ CARDOSO",
       "team": "Chama Congelante",
       "level": 22,
-      "xp": 21388,
-      "mana": 4,
-      "hp": 7,
-      "gold": 245
+      "xp": 21488,
+      "mana": 5,
+      "hp": 8,
+      "gold": 255
     },
     {
       "house": "A",
       "name": "GUSTAVO WOELLNER PORTELLA",
       "team": "Lobos e Gatunos",
       "level": 22,
-      "xp": 21373,
+      "xp": 21473,
       "mana": 10,
       "hp": 10,
-      "gold": 1090
+      "gold": 1100
     },
     {
       "house": "A",
       "name": "CALEB MALGAREZE CARNEIRO",
       "team": "Dragoes de Combate",
       "level": 22,
-      "xp": 21290,
+      "xp": 21420,
       "mana": 10,
       "hp": 10,
-      "gold": 1165
+      "gold": 1205
     },
     {
       "house": "B",
       "name": "LIVIA DE LARA DOS SANTOS",
       "team": "Chama Congelante",
       "level": 22,
-      "xp": 21233,
-      "mana": 4,
-      "hp": 7,
-      "gold": 2784
+      "xp": 21333,
+      "mana": 5,
+      "hp": 8,
+      "gold": 2794
     },
     {
       "house": "A",
       "name": "ARTHUR SIMER DE SOUZA",
       "team": "Lobos e Gatunos",
       "level": 22,
-      "xp": 21213,
+      "xp": 21313,
       "mana": 10,
       "hp": 10,
-      "gold": 1291
+      "gold": 1301
     },
     {
       "house": "C",
       "name": "ESTER SOUSA ALVES",
       "team": "Lobos e Gatunos",
       "level": 22,
-      "xp": 21087,
-      "mana": 0,
-      "hp": 4,
-      "gold": 2422
-    },
-    {
-      "house": "C",
-      "name": "ARTHUR CALEB SANTOS LIMA",
-      "team": "Lobos e Gatunos",
-      "level": 22,
-      "xp": 21066,
-      "mana": 0,
-      "hp": 6,
-      "gold": 2662
+      "xp": 21197,
+      "mana": 1,
+      "hp": 5,
+      "gold": 2442
     },
     {
       "house": "C",
@@ -462,190 +452,200 @@
       "name": "EMANUEL DE PAULA ANDRADE",
       "team": "Lobos e Gatunos",
       "level": 21,
-      "xp": 20758,
-      "mana": 4,
-      "hp": 6,
-      "gold": 117
+      "xp": 20858,
+      "mana": 5,
+      "hp": 7,
+      "gold": 127
     },
     {
       "house": "A",
       "name": "DAVI OLIVEIRA CARNEIRO",
       "team": "Chama Congelante",
       "level": 21,
-      "xp": 20698,
+      "xp": 20798,
       "mana": 10,
       "hp": 10,
-      "gold": 2390
+      "gold": 2400
+    },
+    {
+      "house": "C",
+      "name": "ARTHUR CALEB SANTOS LIMA",
+      "team": "Lobos e Gatunos",
+      "level": 21,
+      "xp": 20776,
+      "mana": 0,
+      "hp": 4,
+      "gold": 2452
     },
     {
       "house": "A",
       "name": "KENIDY RYAN OLIVEIRA DOS SANTOS",
       "team": "Chama Congelante",
       "level": 21,
-      "xp": 20325,
+      "xp": 20445,
       "mana": 10,
       "hp": 10,
-      "gold": 2714
+      "gold": 2744
     },
     {
       "house": "C",
       "name": "SOPHIA DA ROSA",
       "team": "Fadas Guerreiras",
       "level": 21,
-      "xp": 20189,
-      "mana": 1,
-      "hp": 5,
-      "gold": 24
+      "xp": 20289,
+      "mana": 2,
+      "hp": 6,
+      "gold": 34
     },
     {
       "house": "A",
       "name": "ELOA CRISTINA DE LIMA BARRETO",
       "team": "Dragoes de Combate",
       "level": 21,
-      "xp": 20070,
+      "xp": 20210,
       "mana": 10,
       "hp": 10,
-      "gold": 416
+      "gold": 466
     },
     {
       "house": "C",
       "name": "AGATHA APARECIDA CAMARGO",
       "team": "Cavaleiros e Guerreiros",
-      "level": 20,
-      "xp": 19986,
-      "mana": 0,
-      "hp": 2,
-      "gold": 1702
+      "level": 21,
+      "xp": 20086,
+      "mana": 2,
+      "hp": 3,
+      "gold": 1712
     },
     {
       "house": "B",
       "name": "DÁFINI GABRIELLY DE MORAIS CORDEIRO",
       "team": "Magicos e Engenheiros",
-      "level": 20,
-      "xp": 19923,
-      "mana": 4,
-      "hp": 6,
-      "gold": 1563
+      "level": 21,
+      "xp": 20023,
+      "mana": 6,
+      "hp": 7,
+      "gold": 1573
     },
     {
       "house": "C",
       "name": "MARIA VITORIA DA SILVA CASTRO",
       "team": "Cavaleiros e Guerreiros",
       "level": 20,
-      "xp": 19746,
-      "mana": 0,
-      "hp": 3,
-      "gold": 0
+      "xp": 19866,
+      "mana": 1,
+      "hp": 4,
+      "gold": 30
     },
     {
       "house": "A",
       "name": "ALINE FERREIRA",
       "team": "Dragoes de Combate",
       "level": 20,
-      "xp": 19610,
+      "xp": 19740,
       "mana": 10,
       "hp": 10,
-      "gold": 845
+      "gold": 885
     },
     {
       "house": "B",
       "name": "MARIA VITORIA",
       "team": "Magicos e Engenheiros",
       "level": 20,
-      "xp": 19571,
-      "mana": 4,
-      "hp": 7,
-      "gold": 0
+      "xp": 19681,
+      "mana": 5,
+      "hp": 8,
+      "gold": 20
     },
     {
       "house": "B",
       "name": "ANA ALICE MARCONDES PRADO DA SILVA",
       "team": "Fadas Guerreiras",
       "level": 20,
-      "xp": 19465,
-      "mana": 4,
-      "hp": 6,
-      "gold": 2702
+      "xp": 19575,
+      "mana": 5,
+      "hp": 7,
+      "gold": 2722
     },
     {
       "house": "B",
       "name": "JOAO VICTOR DA ROSA CAMARGO",
       "team": "Dragoes de Combate",
       "level": 20,
-      "xp": 19399,
-      "mana": 4,
-      "hp": 6,
-      "gold": 2844
+      "xp": 19499,
+      "mana": 5,
+      "hp": 7,
+      "gold": 2854
     },
     {
       "house": "A",
       "name": "OTAVIO CEZAR LEAL BRANDT",
       "team": "Cavaleiros e Guerreiros",
       "level": 20,
-      "xp": 19252,
+      "xp": 19372,
       "mana": 10,
       "hp": 10,
-      "gold": 2166
-    },
-    {
-      "house": "B",
-      "name": "AGATHA BEATRIZ LEAL SALES",
-      "team": "Magicos e Engenheiros",
-      "level": 20,
-      "xp": 19173,
-      "mana": 4,
-      "hp": 6,
-      "gold": 0
+      "gold": 2196
     },
     {
       "house": "B",
       "name": "ADRYAN MURILO ALMEIDA LUCIDORIO",
       "team": "Dragoes de Combate",
       "level": 20,
-      "xp": 19144,
-      "mana": 4,
-      "hp": 6,
-      "gold": 1981
+      "xp": 19304,
+      "mana": 7,
+      "hp": 9,
+      "gold": 1031
+    },
+    {
+      "house": "B",
+      "name": "AGATHA BEATRIZ LEAL SALES",
+      "team": "Magicos e Engenheiros",
+      "level": 20,
+      "xp": 19273,
+      "mana": 5,
+      "hp": 7,
+      "gold": 10
     },
     {
       "house": "A",
       "name": "SOPHIA LOPES",
       "team": "Fadas Guerreiras",
       "level": 20,
-      "xp": 19118,
+      "xp": 19218,
       "mana": 10,
       "hp": 10,
-      "gold": 2963
+      "gold": 2973
     },
     {
       "house": "C",
       "name": "YURI PIETRO PORTES E GOES",
       "team": "Magicos e Engenheiros",
       "level": 20,
-      "xp": 19064,
-      "mana": 0,
-      "hp": 6,
-      "gold": 3054
+      "xp": 19184,
+      "mana": 1,
+      "hp": 7,
+      "gold": 3084
     },
     {
       "house": "C",
       "name": "ANA MARIA",
       "team": "Lobos e Gatunos",
       "level": 20,
-      "xp": 19056,
-      "mana": 0,
-      "hp": 2,
-      "gold": 2835
+      "xp": 19166,
+      "mana": 1,
+      "hp": 3,
+      "gold": 2855
     },
     {
       "house": "B",
       "name": "RAFAEL TABOR",
       "team": "Dragoes de Combate",
-      "level": 19,
-      "xp": 18907,
-      "mana": 8,
+      "level": 20,
+      "xp": 19007,
+      "mana": 10,
       "hp": 10,
-      "gold": 2149
+      "gold": 2159
     },
     {
       "house": "C",
@@ -662,40 +662,50 @@
       "name": "ALICE CAROLINE M. DOS SANTOS",
       "team": "Magicos e Engenheiros",
       "level": 19,
-      "xp": 18633,
+      "xp": 18753,
       "mana": 10,
       "hp": 10,
-      "gold": 665
+      "gold": 695
     },
     {
       "house": "A",
       "name": "VALDINEI IZAEL TYMKIW",
       "team": "Lobos e Gatunos",
       "level": 19,
-      "xp": 18588,
+      "xp": 18688,
       "mana": 10,
       "hp": 10,
-      "gold": 2632
+      "gold": 2642
     },
     {
       "house": "B",
       "name": "KAUA R. GOMES",
       "team": "Cavaleiros e Guerreiros",
       "level": 19,
-      "xp": 18430,
+      "xp": 18530,
       "mana": 10,
-      "hp": 9,
-      "gold": 2063
+      "hp": 10,
+      "gold": 2073
     },
     {
       "house": "A",
       "name": "MAYARA MARTINS",
       "team": "Magicos e Engenheiros",
       "level": 19,
-      "xp": 18168,
+      "xp": 18288,
       "mana": 10,
       "hp": 10,
-      "gold": 491
+      "gold": 521
+    },
+    {
+      "house": "A",
+      "name": "ANA JULIA PIMENTEL GOMES",
+      "team": "Fadas Guerreiras",
+      "level": 19,
+      "xp": 18186,
+      "mana": 10,
+      "hp": 10,
+      "gold": 664
     },
     {
       "house": "C",
@@ -709,33 +719,13 @@
     },
     {
       "house": "A",
-      "name": "ANA JULIA PIMENTEL GOMES",
-      "team": "Fadas Guerreiras",
-      "level": 19,
-      "xp": 18076,
-      "mana": 10,
-      "hp": 10,
-      "gold": 644
-    },
-    {
-      "house": "A",
       "name": "JAN IKARO SILVA",
       "team": "Cavaleiros e Guerreiros",
       "level": 18,
-      "xp": 17696,
+      "xp": 17806,
       "mana": 10,
       "hp": 10,
-      "gold": 1620
-    },
-    {
-      "house": "A",
-      "name": "KAUA HENRIQUE CASTANHO SILVA",
-      "team": "Cavaleiros e Guerreiros",
-      "level": 18,
-      "xp": 17693,
-      "mana": 10,
-      "hp": 10,
-      "gold": 246
+      "gold": 1640
     },
     {
       "house": "C",
@@ -745,207 +735,217 @@
       "xp": 17628,
       "mana": 0,
       "hp": 0,
-      "gold": 265
+      "gold": 165
+    },
+    {
+      "house": "A",
+      "name": "KAUA HENRIQUE CASTANHO SILVA",
+      "team": "Cavaleiros e Guerreiros",
+      "level": 18,
+      "xp": 17593,
+      "mana": 6,
+      "hp": 5,
+      "gold": 56
     },
     {
       "house": "C",
       "name": "MIGUEL JUSTUS LEITE",
       "team": "Chama Congelante",
       "level": 18,
-      "xp": 17476,
-      "mana": 0,
+      "xp": 17376,
+      "mana": 1,
       "hp": 3,
-      "gold": 172
+      "gold": 102
     },
     {
       "house": "A",
       "name": "JONAS LEAL",
       "team": "Chama Congelante",
       "level": 18,
-      "xp": 17168,
+      "xp": 17278,
       "mana": 10,
       "hp": 10,
-      "gold": 716
+      "gold": 736
     },
     {
       "house": "B",
       "name": "SAMEL JUNIOR RODRIGUES DOS SANTOS",
       "team": "Cavaleiros e Guerreiros",
-      "level": 17,
-      "xp": 16989,
-      "mana": 4,
-      "hp": 6,
-      "gold": 0
+      "level": 18,
+      "xp": 17099,
+      "mana": 6,
+      "hp": 7,
+      "gold": 20
     },
     {
       "house": "B",
       "name": "DAVIH EMANUEL MATSEN CAMARGO",
       "team": "Dragoes de Combate",
       "level": 17,
-      "xp": 16209,
-      "mana": 1,
-      "hp": 4,
-      "gold": 0
+      "xp": 16309,
+      "mana": 2,
+      "hp": 5,
+      "gold": 10
     },
     {
       "house": "A",
       "name": "ARTHUR OLIVEIRA RICARDO",
       "team": "Cavaleiros e Guerreiros",
-      "level": 16,
-      "xp": 15928,
-      "mana": 10,
-      "hp": 10,
-      "gold": 216
-    },
-    {
-      "house": "B",
-      "name": "VINICIUS GABRIEL BOHMANN SOARES",
-      "team": "Cavaleiros e Guerreiros",
-      "level": 16,
-      "xp": 15694,
-      "mana": 2,
-      "hp": 7,
-      "gold": 200
-    },
-    {
-      "house": "B",
-      "name": "NATHALIA DE LIMA",
-      "team": "Lobos e Gatunos",
-      "level": 15,
-      "xp": 14899,
-      "mana": 5,
-      "hp": 6,
-      "gold": 100
-    },
-    {
-      "house": "B",
-      "name": "LAÍS",
-      "team": "Magicos e Engenheiros",
-      "level": 14,
-      "xp": 13597,
-      "mana": 4,
-      "hp": 6,
-      "gold": 247
-    },
-    {
-      "house": "A",
-      "name": "EMANUEL MACHADO",
-      "team": "Magicos e Engenheiros",
-      "level": 14,
-      "xp": 13498,
-      "mana": 10,
-      "hp": 10,
-      "gold": 1262
-    },
-    {
-      "house": "C",
-      "name": "DERICK AUGUSTO DOMINGUES BUENO",
-      "team": "Chama Congelante",
-      "level": 13,
-      "xp": 12371,
-      "mana": 0,
-      "hp": 3,
-      "gold": 219
-    },
-    {
-      "house": "B",
-      "name": "LEANDRO",
-      "team": "Lobos e Gatunos",
-      "level": 13,
-      "xp": 12306,
-      "mana": 4,
-      "hp": 7,
-      "gold": 0
-    },
-    {
-      "house": "A",
-      "name": "HENRIQUE",
-      "team": "Chama Congelante",
-      "level": 13,
-      "xp": 12268,
-      "mana": 10,
-      "hp": 10,
-      "gold": 316
-    },
-    {
-      "house": "C",
-      "name": "LAVÍNIA RAMOS",
-      "team": "Lobos e Gatunos",
-      "level": 10,
-      "xp": 9103,
-      "mana": 0,
-      "hp": 4,
-      "gold": 2152
-    },
-    {
-      "house": "C",
-      "name": "LAVINIA SAMIELLY",
-      "team": "Magicos e Engenheiros",
-      "level": 8,
-      "xp": 7878,
-      "mana": 0,
-      "hp": 2,
-      "gold": 2082
-    },
-    {
-      "house": "A",
-      "name": "GABRIEL MARCONDES",
-      "team": "Cavaleiros e Guerreiros",
-      "level": 6,
-      "xp": 5750,
-      "mana": 6,
-      "hp": 8,
-      "gold": 474
-    },
-    {
-      "house": "A",
-      "name": "PEDRO CORREA",
-      "team": "Magicos e Engenheiros",
-      "level": 5,
-      "xp": 4711,
-      "mana": 6,
-      "hp": 8,
-      "gold": 300
-    },
-    {
-      "house": "A",
-      "name": "VALENTINE TOBIAS",
-      "team": "Fadas Guerreiras",
-      "level": 3,
-      "xp": 2706,
-      "mana": 10,
-      "hp": 10,
-      "gold": 350
-    },
-    {
-      "house": "A",
-      "name": "JHONNY DO PRADO",
-      "team": "Lobos e Gatunos",
-      "level": 2,
-      "xp": 1172,
+      "level": 17,
+      "xp": 16038,
       "mana": 10,
       "hp": 10,
       "gold": 236
     },
     {
       "house": "B",
+      "name": "VINICIUS GABRIEL BOHMANN SOARES",
+      "team": "Cavaleiros e Guerreiros",
+      "level": 16,
+      "xp": 15794,
+      "mana": 3,
+      "hp": 8,
+      "gold": 210
+    },
+    {
+      "house": "B",
+      "name": "NATHALIA DE LIMA",
+      "team": "Lobos e Gatunos",
+      "level": 16,
+      "xp": 15009,
+      "mana": 7,
+      "hp": 7,
+      "gold": 120
+    },
+    {
+      "house": "B",
+      "name": "LAÍS",
+      "team": "Magicos e Engenheiros",
+      "level": 14,
+      "xp": 13697,
+      "mana": 5,
+      "hp": 7,
+      "gold": 257
+    },
+    {
+      "house": "A",
+      "name": "EMANUEL MACHADO",
+      "team": "Magicos e Engenheiros",
+      "level": 14,
+      "xp": 13598,
+      "mana": 10,
+      "hp": 10,
+      "gold": 1272
+    },
+    {
+      "house": "B",
+      "name": "LEANDRO",
+      "team": "Lobos e Gatunos",
+      "level": 13,
+      "xp": 12406,
+      "mana": 5,
+      "hp": 8,
+      "gold": 10
+    },
+    {
+      "house": "C",
+      "name": "DERICK AUGUSTO DOMINGUES BUENO",
+      "team": "Chama Congelante",
+      "level": 13,
+      "xp": 12401,
+      "mana": 0,
+      "hp": 3,
+      "gold": 159
+    },
+    {
+      "house": "A",
+      "name": "HENRIQUE",
+      "team": "Chama Congelante",
+      "level": 13,
+      "xp": 12368,
+      "mana": 10,
+      "hp": 10,
+      "gold": 326
+    },
+    {
+      "house": "C",
+      "name": "LAVÍNIA RAMOS",
+      "team": "Lobos e Gatunos",
+      "level": 10,
+      "xp": 9233,
+      "mana": 1,
+      "hp": 5,
+      "gold": 2192
+    },
+    {
+      "house": "C",
+      "name": "LAVINIA SAMIELLY",
+      "team": "Magicos e Engenheiros",
+      "level": 8,
+      "xp": 7778,
+      "mana": 0,
+      "hp": 1,
+      "gold": 1942
+    },
+    {
+      "house": "A",
+      "name": "GABRIEL MARCONDES",
+      "team": "Cavaleiros e Guerreiros",
+      "level": 6,
+      "xp": 5880,
+      "mana": 7,
+      "hp": 9,
+      "gold": 514
+    },
+    {
+      "house": "A",
+      "name": "PEDRO CORREA",
+      "team": "Magicos e Engenheiros",
+      "level": 5,
+      "xp": 4611,
+      "mana": 5,
+      "hp": 7,
+      "gold": 210
+    },
+    {
+      "house": "A",
+      "name": "VALENTINE TOBIAS",
+      "team": "Fadas Guerreiras",
+      "level": 3,
+      "xp": 2806,
+      "mana": 10,
+      "hp": 10,
+      "gold": 360
+    },
+    {
+      "house": "A",
+      "name": "JHONNY DO PRADO",
+      "team": "Lobos e Gatunos",
+      "level": 2,
+      "xp": 1072,
+      "mana": 6,
+      "hp": 6,
+      "gold": 146
+    },
+    {
+      "house": "B",
       "name": "JOAO MIGUEL ANJOS DE DEUS",
       "team": "Cavaleiros e Guerreiros",
       "level": 1,
-      "xp": 130,
-      "mana": 0,
-      "hp": 2,
-      "gold": 0
+      "xp": 240,
+      "mana": 1,
+      "hp": 3,
+      "gold": 20
     },
     {
       "house": "B",
       "name": "DAVI LUCAS SOUZA",
       "team": "Lobos e Gatunos",
       "level": 1,
-      "xp": 0,
-      "mana": 0,
-      "hp": 3,
-      "gold": 0
+      "xp": 120,
+      "mana": 1,
+      "hp": 4,
+      "gold": 30
     },
     {
       "house": "C",
@@ -992,18 +992,18 @@
     {
       "code": "A",
       "axes": {
-        "conv": 6.19,
+        "conv": 6.17,
         "tech": 9.44,
         "learn": 10,
         "comp": 9.32,
         "mission": 10
       },
-      "score": 8.27
+      "score": 8.26
     },
     {
       "code": "B",
       "axes": {
-        "conv": 5.8,
+        "conv": 5.81,
         "tech": 7.58,
         "learn": 10,
         "comp": 9.73,
@@ -1014,15 +1014,15 @@
     {
       "code": "C",
       "axes": {
-        "conv": 5.47,
+        "conv": 5.44,
         "tech": 7.25,
         "learn": 10,
         "comp": 10,
         "mission": 10
       },
-      "score": 7.5
+      "score": 7.49
     }
   ],
-  "indexComputedAt": "2026-12-10T19:38:01.789Z",
+  "indexComputedAt": "2026-12-11T17:28:58.086Z",
   "indexMethod": "v1.3: referência histórica + recompensas genéricas válidas em Aprendizagem; revisão histórica pendente"
 }
